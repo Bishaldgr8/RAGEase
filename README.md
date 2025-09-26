@@ -152,3 +152,6 @@ This advanced system is production-ready with:
 - Modular architecture
 
 Experience the future of conversational AI today!
+
+## Overview
+RAGEase: RAG utilities and examples.
