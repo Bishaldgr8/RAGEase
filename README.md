@@ -155,3 +155,6 @@ Experience the future of conversational AI today!
 
 ## Overview
 RAGEase: RAG utilities and examples.
+
+## Usage
+Instructions coming soon.
