@@ -158,3 +158,6 @@ RAGEase: RAG utilities and examples.
 
 ## Usage
 Instructions coming soon.
+
+## Status
+Work in progress.
